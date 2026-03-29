@@ -72,9 +72,64 @@ Notes:
 - For hosted sites, image/video URLs must be web-accessible (local `D:\...` paths will not load in browser).
 - Keep Drive files/folders shared for public viewing if you want recruiters to view media.
 
-## Hosting (Automated)
+## GitHub account and live URL
 
-1. Create a GitHub repository.
-2. Push this folder to the `main` branch.
-3. In repository settings, enable Pages and set source to **GitHub Actions**.
-4. Every push to `main` auto-deploys your site.
+| | |
+|---|---|
+| **Username** | [AtharvaMestry17](https://github.com/AtharvaMestry17) |
+| **Repository** | [AtharvaMestry17.github.io](https://github.com/AtharvaMestry17/AtharvaMestry17.github.io) (required name for a **user** GitHub Pages site) |
+| **Site (after deploy)** | [https://atharvamestry17.github.io/](https://atharvamestry17.github.io/) |
+
+This folder already has `origin` set to `https://github.com/AtharvaMestry17/AtharvaMestry17.github.io.git` and Git user email `atharva.m172000@gmail.com`.
+
+## Publish to GitHub (first time)
+
+Pushing requires **you** to sign in to GitHub (browser or token). The assistant cannot push on your behalf without credentials.
+
+### Option A — GitHub CLI (recommended)
+
+1. Open PowerShell in this folder and run:
+
+   ```powershell
+   & "$env:ProgramFiles\GitHub CLI\gh.exe" auth login
+   ```
+
+   Choose **GitHub.com**, **HTTPS**, and complete login in the browser.
+
+2. Create the empty repo (if it does not exist yet) and push:
+
+   ```powershell
+   cd d:\Portfolio\GithubPages
+   .\scripts\publish-github.ps1
+   ```
+
+   Or manually:
+
+   ```powershell
+   gh repo create AtharvaMestry17.github.io --public --description "Portfolio — GitHub Pages"
+   git push -u origin main
+   ```
+
+### Option B — GitHub website only
+
+1. Create a **new** repository: [github.com/new](https://github.com/new)  
+   - Name: **AtharvaMestry17.github.io**  
+   - Public  
+   - **Do not** add README, .gitignore, or license (keep the repo empty).
+
+2. Push:
+
+   ```powershell
+   cd d:\Portfolio\GithubPages
+   git push -u origin main
+   ```
+
+   When prompted for a password, use a [Personal Access Token](https://github.com/settings/tokens) (classic: **repo** scope), not your GitHub account password.
+
+## Enable GitHub Pages (one time)
+
+1. Open the repo on GitHub → **Settings** → **Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions** (not “Deploy from a branch” for this workflow).
+3. After the first workflow run finishes, the site will be at **https://atharvamestry17.github.io/**.
+
+Every push to **`main`** triggers `.github/workflows/deploy.yml` and redeploys the site.
