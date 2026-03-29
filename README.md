@@ -114,12 +114,34 @@ cd d:\Portfolio\GithubPages
 git push -u origin main
 ```
 
-## Enable GitHub Pages (one time)
+## Enable GitHub Pages (required before deploy works)
 
-1. Open the [Portfolio](https://github.com/AtharvaMestry17/Portfolio) repo on GitHub → **Settings** → **Pages**.
-2. Under **Build and deployment**, set **Source** to **GitHub Actions** (not “Deploy from a branch” for this workflow).
-3. After the first workflow run finishes, the site will be at **[https://atharvamestry17.github.io/Portfolio/](https://atharvamestry17.github.io/Portfolio/)**.
+The workflow uses **`actions/configure-pages`**, which calls GitHub’s API to read your Pages site. If Pages has **never** been turned on for this repo, that API returns **404 Not Found** and you see:
+
+`Get Pages site failed` / `HttpError: Not Found`
+
+Do this **in the GitHub website** (order matters: enable Pages **before** expecting the workflow to pass):
+
+### 1. Turn on Pages and choose GitHub Actions
+
+1. Open **[Portfolio → Settings → Pages](https://github.com/AtharvaMestry17/Portfolio/settings/pages)**.
+2. Under **Build and deployment** → **Source**, select **GitHub Actions** (not “Deploy from a branch”).
+3. If you only see “Deploy from a branch”, pick any branch once, **Save**, then change **Source** to **GitHub Actions** when it appears, or refresh the page — the UI must show Pages as building via **Actions**.
+
+Until **Source** is **GitHub Actions**, the Pages site record may not exist and the deploy workflow will fail at “Setup Pages”.
+
+### 2. Allow workflows to use `GITHUB_TOKEN` (if deploy still fails)
+
+1. **[Settings → Actions → General](https://github.com/AtharvaMestry17/Portfolio/settings/actions)**.
+2. Under **Workflow permissions**, choose **Read and write permissions** (needed for `pages: write` / deployment in many setups).
+3. **Save**.
+
+### 3. Run the workflow again
+
+**Actions** → **Deploy Portfolio to GitHub Pages** → **Re-run all jobs**.
+
+After a green run, the site should be **[https://atharvamestry17.github.io/Portfolio/](https://atharvamestry17.github.io/Portfolio/)**.
 
 Every push to **`main`** triggers `.github/workflows/deploy.yml` and redeploys the site.
 
-**Optional:** To use the shorter URL `https://atharvamestry17.github.io/` with no `/Portfolio/` path, create a separate repo named **`AtharvaMestry17.github.io`** and push this project there (or add a custom domain in Pages settings).
+**Optional:** For the root URL `https://atharvamestry17.github.io/` (no `/Portfolio/`), use a repo named **`AtharvaMestry17.github.io`** or a custom domain in Pages settings.
