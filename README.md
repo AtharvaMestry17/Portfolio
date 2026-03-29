@@ -4,7 +4,9 @@ This is a one-page portfolio focused on mechanical and robotics roles.
 
 ## Repository (Git)
 
-This project is a static site tracked with Git. Typical workflow:
+The repo is initialized in this folder with the default branch **`main`**. If Git is not on your PATH yet, use the full path to `git.exe` (for example `C:\Program Files\Git\bin\git.exe` on Windows) or restart the terminal after installing [Git for Windows](https://git-scm.com/download/win).
+
+Typical workflow:
 
 ```bash
 cd path/to/GithubPages
@@ -17,7 +19,6 @@ First-time push to GitHub (after creating an empty repo):
 
 ```bash
 git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-git branch -M main
 git push -u origin main
 ```
 
