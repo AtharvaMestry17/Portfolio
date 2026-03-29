@@ -17,7 +17,7 @@ if (-not (Test-Path $git)) {
   $git = Join-Path ${env:ProgramFiles} "Git\bin\git.exe"
 }
 
-$repoName = "AtharvaMestry17.github.io"
+$repoName = "Portfolio"
 
 & $gh auth status 2>$null
 if ($LASTEXITCODE -ne 0) {
@@ -38,4 +38,4 @@ Set-Location (Join-Path $PSScriptRoot "..")
 
 Write-Host ""
 Write-Host "Next: GitHub repo Settings -> Pages -> Build: GitHub Actions"
-Write-Host "Site URL (after deploy): https://atharvamestry17.github.io/"
+Write-Host "Site URL (after deploy): https://atharvamestry17.github.io/Portfolio/"

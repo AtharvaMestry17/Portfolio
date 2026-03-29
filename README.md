@@ -77,12 +77,12 @@ Notes:
 | | |
 |---|---|
 | **Username** | [AtharvaMestry17](https://github.com/AtharvaMestry17) |
-| **Repository** | [AtharvaMestry17.github.io](https://github.com/AtharvaMestry17/AtharvaMestry17.github.io) (required name for a **user** GitHub Pages site) |
-| **Site (after deploy)** | [https://atharvamestry17.github.io/](https://atharvamestry17.github.io/) |
+| **Repository** | [AtharvaMestry17/Portfolio](https://github.com/AtharvaMestry17/Portfolio) |
+| **Site (after deploy)** | [https://atharvamestry17.github.io/Portfolio/](https://atharvamestry17.github.io/Portfolio/) (project site; path matches the repo name) |
 
 This folder has **`origin`** set to SSH:
 
-`git@github.com:AtharvaMestry17/AtharvaMestry17.github.io.git`
+`git@github.com:AtharvaMestry17/Portfolio.git`
 
 Git user email in this repo: **atharva.m172000@gmail.com**.
 
@@ -114,54 +114,12 @@ cd d:\Portfolio\GithubPages
 git push -u origin main
 ```
 
-If the repo does not exist yet, create it on GitHub first (empty repo named **AtharvaMestry17.github.io**), then push.
-
-Pushing still requires the key to be added on GitHub (above) or HTTPS with a token.
-
-### Option A — GitHub CLI (recommended)
-
-1. Open PowerShell in this folder and run:
-
-   ```powershell
-   & "$env:ProgramFiles\GitHub CLI\gh.exe" auth login
-   ```
-
-   Choose **GitHub.com**, **HTTPS**, and complete login in the browser.
-
-2. Create the empty repo (if it does not exist yet) and push:
-
-   ```powershell
-   cd d:\Portfolio\GithubPages
-   .\scripts\publish-github.ps1
-   ```
-
-   Or manually:
-
-   ```powershell
-   gh repo create AtharvaMestry17.github.io --public --description "Portfolio — GitHub Pages"
-   git push -u origin main
-   ```
-
-### Option B — GitHub website only
-
-1. Create a **new** repository: [github.com/new](https://github.com/new)  
-   - Name: **AtharvaMestry17.github.io**  
-   - Public  
-   - **Do not** add README, .gitignore, or license (keep the repo empty).
-
-2. Push:
-
-   ```powershell
-   cd d:\Portfolio\GithubPages
-   git push -u origin main
-   ```
-
-   When prompted for a password, use a [Personal Access Token](https://github.com/settings/tokens) (classic: **repo** scope), not your GitHub account password.
-
 ## Enable GitHub Pages (one time)
 
-1. Open the repo on GitHub → **Settings** → **Pages**.
+1. Open the [Portfolio](https://github.com/AtharvaMestry17/Portfolio) repo on GitHub → **Settings** → **Pages**.
 2. Under **Build and deployment**, set **Source** to **GitHub Actions** (not “Deploy from a branch” for this workflow).
-3. After the first workflow run finishes, the site will be at **https://atharvamestry17.github.io/**.
+3. After the first workflow run finishes, the site will be at **[https://atharvamestry17.github.io/Portfolio/](https://atharvamestry17.github.io/Portfolio/)**.
 
 Every push to **`main`** triggers `.github/workflows/deploy.yml` and redeploys the site.
+
+**Optional:** To use the shorter URL `https://atharvamestry17.github.io/` with no `/Portfolio/` path, create a separate repo named **`AtharvaMestry17.github.io`** and push this project there (or add a custom domain in Pages settings).
