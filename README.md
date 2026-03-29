@@ -80,11 +80,43 @@ Notes:
 | **Repository** | [AtharvaMestry17.github.io](https://github.com/AtharvaMestry17/AtharvaMestry17.github.io) (required name for a **user** GitHub Pages site) |
 | **Site (after deploy)** | [https://atharvamestry17.github.io/](https://atharvamestry17.github.io/) |
 
-This folder already has `origin` set to `https://github.com/AtharvaMestry17/AtharvaMestry17.github.io.git` and Git user email `atharva.m172000@gmail.com`.
+This folder has **`origin`** set to SSH:
+
+`git@github.com:AtharvaMestry17/AtharvaMestry17.github.io.git`
+
+Git user email in this repo: **atharva.m172000@gmail.com**.
+
+### SSH key (this PC)
+
+A dedicated key was generated (private key stays only under your user profile — **never** share or commit it):
+
+- Private: `C:\Users\athar\.ssh\id_ed25519_portfolio_github` (secret)
+- Public: `C:\Users\athar\.ssh\id_ed25519_portfolio_github.pub` (paste into GitHub)
+
+`C:\Users\athar\.ssh\config` points `github.com` at that key.
+
+**Add the public key on GitHub:** [SSH and GPG keys](https://github.com/settings/keys) → **New SSH key** → paste the **entire** `.pub` line → Save.
+
+Then test:
+
+```powershell
+ssh -T git@github.com
+```
+
+You should see: `Hi AtharvaMestry17! You've successfully authenticated...`
 
 ## Publish to GitHub (first time)
 
-Pushing requires **you** to sign in to GitHub (browser or token). The assistant cannot push on your behalf without credentials.
+After SSH works, push from this folder:
+
+```powershell
+cd d:\Portfolio\GithubPages
+git push -u origin main
+```
+
+If the repo does not exist yet, create it on GitHub first (empty repo named **AtharvaMestry17.github.io**), then push.
+
+Pushing still requires the key to be added on GitHub (above) or HTTPS with a token.
 
 ### Option A — GitHub CLI (recommended)
 
