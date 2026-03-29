@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Humanoid Robot Hand (22 DOF)",
+    "brief": "Designed and built a dexterous robotic hand with tendon and direct-servo actuation, PID control, and potentiometer feedback to improve precision and natural motion.",
+    "category": "projects",
+    "tags": ["Robotics", "Mechanical Design", "Controls", "Prototyping"],
+    "video": "https://drive.google.com/file/d/1KIAjZm3W-Y06YOA01G-vr2h_a5vVgDv2/view?usp=drive_link",
+    "videoThumbnail": "assets/humanoid-hand-thumb.png",
+    "images": [],
+    "imagesFolder": "https://drive.google.com/drive/folders/13q3_RQT5xcoqNNgnOQ89xX55moO-xfgb?usp=sharing",
+    "detailsLink": "https://drive.google.com/drive/folders/13q3_RQT5xcoqNNgnOQ89xX55moO-xfgb?usp=sharing"
+  },
+  {
+    "title": "PID Controlled Rocket Stabilization",
+    "brief": "Led a 4-member team to create a closed-loop rocket body stabilization system using accelerometer feedback, differential PID logic, and Arduino-MATLAB control integration.",
+    "category": "projects",
+    "tags": ["Control Systems", "Embedded", "Testing", "Team Lead"],
+    "video": "",
+    "videoThumbnail": "",
+    "images": [],
+    "imagesFolder": "https://drive.google.com/drive/folders/13q3_RQT5xcoqNNgnOQ89xX55moO-xfgb?usp=sharing",
+    "detailsLink": ""
+  },
+  {
+    "title": "MorphoGrip Adaptive Robotic End-Effector",
+    "brief": "Developed a two-finger/three-finger switchable gripper using CAD, FEA for soft material behavior, rapid prototyping, and microcontroller-based operation.",
+    "category": "projects",
+    "tags": ["End Effector", "FEA", "CAD", "Hardware"],
+    "video": "",
+    "videoThumbnail": "",
+    "images": [],
+    "imagesFolder": "https://drive.google.com/drive/folders/13q3_RQT5xcoqNNgnOQ89xX55moO-xfgb?usp=sharing",
+    "detailsLink": ""
+  },
+  {
+    "title": "Path Planning & Perception in Uncertain Environments",
+    "brief": "Implemented A*, Dijkstra, and particle filter methods in MATLAB for faster route planning and improved real-time state estimation.",
+    "category": "research",
+    "tags": ["Autonomy", "Perception", "MATLAB", "Algorithms"],
+    "video": "",
+    "videoThumbnail": "",
+    "images": [],
+    "imagesFolder": "https://drive.google.com/drive/folders/13q3_RQT5xcoqNNgnOQ89xX55moO-xfgb?usp=sharing",
+    "detailsLink": ""
+  },
+  {
+    "title": "MagLev Drive: Levitation & Propulsion Prototype",
+    "brief": "Built a prototype featuring electromagnetic levitation and linear motor propulsion to explore practical mechatronics inspired by Hyperloop concepts.",
+    "category": "projects",
+    "tags": ["Electromagnetics", "Linear Motor", "Prototyping", "Mechatronics"],
+    "video": "",
+    "videoThumbnail": "",
+    "images": [],
+    "imagesFolder": "https://drive.google.com/drive/folders/13q3_RQT5xcoqNNgnOQ89xX55moO-xfgb?usp=sharing",
+    "detailsLink": ""
+  }
+]

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atharva Mestry | Mechanical & Robotics</title>
+    <meta
+      name="description"
+      content="Mechanical & Robotics engineer — design, prototyping, electromechanical integration, and testing."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand">Atharva Mestry</a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-inner">
+          <p class="kicker">Mechanical & Robotics</p>
+          <h1 class="hero-title">
+            Turning ideas into<br />
+            <span class="hero-em">real machines.</span>
+          </h1>
+          <p class="hero-lede">
+            I focus on mechanical design, hardware prototyping,
+            electromechanical integration, and testing — building systems
+            that pair solid design with controls and validation in the real world.
+          </p>
+          <p class="hero-meta">
+            New York Metropolitan Area · M.S. Mechanical Engineering
+          </p>
+          <p class="hero-cta">
+            <a class="link-arrow" href="#projects">View projects</a>
+          </p>
+        </div>
+      </section>
+
+      <section id="about" class="section section--border">
+        <div class="container narrow">
+          <h2 class="section-label">About</h2>
+          <p class="prose">
+            I am an early-career engineer with hands-on execution across CAD,
+            rapid prototyping, control systems, embedded integration, and iterative
+            testing. I want to contribute to teams building advanced robotic and
+            mechanical systems with measurable impact — from human-scale
+            mechanisms to closed-loop electromechanical systems.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-label">Skills</h2>
+          <ul class="skill-list">
+            <li>
+              <span class="skill-name">Mechanical design</span>
+              <span class="skill-detail">SolidWorks, assemblies, DFM-aware iteration</span>
+            </li>
+            <li>
+              <span class="skill-name">Hardware prototyping</span>
+              <span class="skill-detail">3D printing (SLA/FDM), fabrication, design–test cycles</span>
+            </li>
+            <li>
+              <span class="skill-name">Controls & robotics</span>
+              <span class="skill-detail">PID, motion planning, MATLAB / Arduino workflows</span>
+            </li>
+            <li>
+              <span class="skill-name">Electromechanical integration</span>
+              <span class="skill-detail">Sensors, ESC/PWM, microcontrollers</span>
+            </li>
+            <li>
+              <span class="skill-name">Simulation & analysis</span>
+              <span class="skill-detail">FEA, flow/thermal, nonlinear stress</span>
+            </li>
+            <li>
+              <span class="skill-name">Testing & validation</span>
+              <span class="skill-detail">Closed-loop tests, debugging, verification</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="experience" class="section section--border">
+        <div class="container">
+          <h2 class="section-label">Highlights</h2>
+          <div class="highlight-grid">
+            <article class="highlight">
+              <h3 class="highlight-title">Humanoid robot hand (22 DOF)</h3>
+              <p class="prose small">
+                Built from scratch: tendon and direct-servo actuation, PID
+                control, potentiometer feedback.
+              </p>
+            </article>
+            <article class="highlight">
+              <h3 class="highlight-title">PID rocket stabilization</h3>
+              <p class="prose small">
+                Led a team on a closed-loop stabilization prototype: sensors,
+                Arduino–MATLAB integration, real-time thrust correction.
+              </p>
+            </article>
+            <article class="highlight">
+              <h3 class="highlight-title">MorphoGrip end-effector</h3>
+              <p class="prose small">
+                Mode-switching gripper: CAD, FEA for materials, rapid prototyping,
+                microcontroller operation.
+              </p>
+            </article>
+            <article class="highlight">
+              <h3 class="highlight-title">More</h3>
+              <p class="prose small">
+                SAE BAJA, MagLev prototype, Stirling engine build, manufacturing
+                and tool-room exposure.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="projects-bar">
+            <h2 class="section-label section-label--inline">Projects</h2>
+            <div class="tabs" role="tablist" aria-label="Project filters">
+              <button type="button" class="tab-btn active" data-filter="projects" role="tab" aria-selected="true">Work</button>
+              <button type="button" class="tab-btn" data-filter="research" role="tab" aria-selected="false">Research</button>
+              <button type="button" class="tab-btn" data-filter="all" role="tab" aria-selected="false">All</button>
+            </div>
+          </div>
+          <div id="project-grid" class="project-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--footer-cta">
+        <div class="container narrow">
+          <h2 class="section-label">Contact</h2>
+          <p class="prose contact-lede">
+            Open to roles in mechanical and robotics engineering — design,
+            prototyping, integration, and test.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <a href="mailto:atharva.m172000@gmail.com">atharva.m172000@gmail.com</a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/atharva-mestry" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+            <li>
+              <a href="pdf/Atharva Mestry Portfolio.pdf" download>Resume (PDF)</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Atharva Mestry — Mechanical & Robotics Engineer</p>
+      </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
